@@ -1,6 +1,7 @@
 'use client'
 import { motion } from "motion/react";
 import { Mail } from "lucide-react";
+import { FaInstagram } from "react-icons/fa";
 
 export function Contact() {
   return (
@@ -43,7 +44,7 @@ export function Contact() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="flex items-center justify-center gap-4 text-foreground hover:opacity-60 transition-opacity duration-300"
             >
-              <Mail size={20} />
+              <FaInstagram size={20} />
               <a href="https://instagram.com/alexchen.photo" target="_blank" rel="noopener noreferrer" style={{ fontSize: "16px", letterSpacing: "0.3px" }}>
                 @alexchen.photo
               </a>
